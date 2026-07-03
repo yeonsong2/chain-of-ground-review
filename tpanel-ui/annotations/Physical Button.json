@@ -1,0 +1,702 @@
+[
+    {
+        "img_filename": "screenshot_007.png",
+        "bbox": [286, 241, 319, 259],
+        "instruction": "Click the 'Mode' button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_007.png",
+        "bbox": [286, 168, 318, 183],
+        "instruction": "Open the  power",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_007.png",
+        "bbox": [197, 238, 228, 256],
+        "instruction": "Click the up icon",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_007.png",
+        "bbox": [241, 275, 273, 295],
+        "instruction": "Find the confirm button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_007.png",
+        "bbox": [196, 274, 228, 292],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_014.png",
+        "bbox": [28, 338, 53, 367],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_014.png",
+        "bbox": [166, 341, 191, 368],
+        "instruction": "Click the fan speed button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_014.png",
+        "bbox": [228, 343, 252, 366],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_014.png",
+        "bbox": [289, 344, 315, 366],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_017.png",
+        "bbox": [127, 462, 180, 517],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_017.png",
+        "bbox": [266, 463, 321, 515],
+        "instruction": "Click the timer button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_017.png",
+        "bbox": [337, 462, 390, 516],
+        "instruction": "Click the fan button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_017.png",
+        "bbox": [408, 462, 461, 515],
+        "instruction": "Click the up arrow button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_017.png",
+        "bbox": [477, 462, 531, 515],
+        "instruction": "Click the down arrow button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_019.png",
+        "bbox": [47, 468, 86, 509],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_019.png",
+        "bbox": [150, 469, 190, 511],
+        "instruction": "Click the mode button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_019.png",
+        "bbox": [236, 470, 275, 508],
+        "instruction": "Click the fan speed button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_019.png",
+        "bbox": [325, 474, 360, 506],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_019.png",
+        "bbox": [410, 473, 445, 505],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_023.png",
+        "bbox": [50, 390, 76, 411],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_023.png",
+        "bbox": [414, 391, 434, 409],
+        "instruction": "Click the 'M' mode button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_023.png",
+        "bbox": [232, 390, 255, 410],
+        "instruction": "Click the setting button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_023.png",
+        "bbox": [141, 393, 165, 408],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_023.png",
+        "bbox": [322, 392, 347, 408],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_024.png",
+        "bbox": [43, 351, 61, 369],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_024.png",
+        "bbox": [356, 352, 373, 369],
+        "instruction": "Click the 'M' mode button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_024.png",
+        "bbox": [199, 352, 217, 369],
+        "instruction": "Click the setting  button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_024.png",
+        "bbox": [120, 354, 142, 368],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_024.png",
+        "bbox": [275, 354, 298, 367],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_028.jpg",
+        "bbox": [225, 1012, 294, 1081],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_028.jpg",
+        "bbox": [935, 1016, 1010, 1080],
+        "instruction": "Click the 'M' mode button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_028.jpg",
+        "bbox": [570, 1010, 661, 1080],
+        "instruction": "Click the menu button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_028.jpg",
+        "bbox": [405, 1017, 470, 1072],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_028.jpg",
+        "bbox": [763, 1014, 829, 1076],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_031.jpg",
+        "bbox": [79, 666, 171, 754],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_031.jpg",
+        "bbox": [422, 710, 490, 775],
+        "instruction": "Click the mode button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_031.jpg",
+        "bbox": [356, 640, 423, 705],
+        "instruction": "Click the timer button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_031.jpg",
+        "bbox": [496, 613, 564, 679],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_031.jpg",
+        "bbox": [578, 679, 648, 745],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_037.jpg",
+        "bbox": [600, 962, 637, 999],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_037.jpg",
+        "bbox": [423, 967, 456, 998],
+        "instruction": "Click the mode button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_037.jpg",
+        "bbox": [243, 962, 279, 998],
+        "instruction": "Click the fan button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_037.jpg",
+        "bbox": [780, 964, 816, 998],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_037.jpg",
+        "bbox": [958, 968, 997, 997],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_042.jpg",
+        "bbox": [409, 644, 435, 672],
+        "instruction": "Click the power button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_042.jpg",
+        "bbox": [410, 528, 437, 556],
+        "instruction": "Click the menu button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_042.jpg",
+        "bbox": [562, 642, 589, 672],
+        "instruction": "Click the fan button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_042.jpg",
+        "bbox": [251, 530, 276, 555],
+        "instruction": "Click the up temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_042.jpg",
+        "bbox": [248, 644, 277, 672],
+        "instruction": "Click the setting button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+      {
+        "img_filename": "screenshot_042.jpg",
+        "bbox": [563, 528, 588, 556],
+        "instruction": "Click the down temperature button",
+        "data_type": "icon",
+        "data_source": "wenkongqi"
+      },
+    {
+      "img_filename": "screenshot_049.png",
+      "bbox": [286, 241, 319, 259],
+      "instruction": "Click the 'Mode' button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_049.png",
+      "bbox": [286, 168, 318, 183],
+      "instruction": "Open the  power",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_049.png",
+      "bbox": [197, 238, 228, 256],
+      "instruction": "Click the up icon",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_049.png",
+      "bbox": [241, 275, 273, 295],
+      "instruction": "Find the confirm button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_049.png",
+      "bbox": [196, 274, 228, 292],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_056.png",
+      "bbox": [28, 338, 53, 367],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_056.png",
+      "bbox": [166, 341, 191, 368],
+      "instruction": "Click the fan speed button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_056.png",
+      "bbox": [228, 343, 252, 366],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_056.png",
+      "bbox": [289, 344, 315, 366],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_059.png",
+      "bbox": [127, 462, 180, 517],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_059.png",
+      "bbox": [266, 463, 321, 515],
+      "instruction": "Click the timer button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_059.png",
+      "bbox": [337, 462, 390, 516],
+      "instruction": "Click the fan button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_059.png",
+      "bbox": [408, 462, 461, 515],
+      "instruction": "Click the up arrow button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_059.png",
+      "bbox": [477, 462, 531, 515],
+      "instruction": "Click the down arrow button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_061.png",
+      "bbox": [47, 468, 86, 509],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_061.png",
+      "bbox": [150, 469, 190, 511],
+      "instruction": "Click the mode button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_061.png",
+      "bbox": [236, 470, 275, 508],
+      "instruction": "Click the fan speed button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_061.png",
+      "bbox": [325, 474, 360, 506],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_061.png",
+      "bbox": [410, 473, 445, 505],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_065.png",
+      "bbox": [50, 390, 76, 411],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_065.png",
+      "bbox": [414, 391, 434, 409],
+      "instruction": "Click the 'M' mode button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_065.png",
+      "bbox": [232, 390, 255, 410],
+      "instruction": "Click the setting button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_065.png",
+      "bbox": [141, 393, 165, 408],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_065.png",
+      "bbox": [322, 392, 347, 408],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_066.png",
+      "bbox": [43, 351, 61, 369],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_066.png",
+      "bbox": [356, 352, 373, 369],
+      "instruction": "Click the 'M' mode button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_066.png",
+      "bbox": [199, 352, 217, 369],
+      "instruction": "Click the setting  button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_066.png",
+      "bbox": [120, 354, 142, 368],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_066.png",
+      "bbox": [275, 354, 298, 367],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_070.jpg",
+      "bbox": [225, 1012, 294, 1081],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_070.jpg",
+      "bbox": [935, 1016, 1010, 1080],
+      "instruction": "Click the 'M' mode button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_070.jpg",
+      "bbox": [570, 1010, 661, 1080],
+      "instruction": "Click the menu button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_070.jpg",
+      "bbox": [405, 1017, 470, 1072],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_070.jpg",
+      "bbox": [763, 1014, 829, 1076],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_073.jpg",
+      "bbox": [79, 666, 171, 754],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_073.jpg",
+      "bbox": [422, 710, 490, 775],
+      "instruction": "Click the mode button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_073.jpg",
+      "bbox": [356, 640, 423, 705],
+      "instruction": "Click the timer button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_073.jpg",
+      "bbox": [496, 613, 564, 679],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_073.jpg",
+      "bbox": [578, 679, 648, 745],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_079.jpg",
+      "bbox": [600, 962, 637, 999],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_079.jpg",
+      "bbox": [423, 967, 456, 998],
+      "instruction": "Click the mode button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_079.jpg",
+      "bbox": [243, 962, 279, 998],
+      "instruction": "Click the fan button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_079.jpg",
+      "bbox": [780, 964, 816, 998],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_079.jpg",
+      "bbox": [958, 968, 997, 997],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_084.jpg",
+      "bbox": [409, 644, 435, 672],
+      "instruction": "Click the power button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_084.jpg",
+      "bbox": [410, 528, 437, 556],
+      "instruction": "Click the menu button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_084.jpg",
+      "bbox": [562, 642, 589, 672],
+      "instruction": "Click the fan button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_084.jpg",
+      "bbox": [251, 530, 276, 555],
+      "instruction": "Click the up temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_084.jpg",
+      "bbox": [248, 644, 277, 672],
+      "instruction": "Click the setting button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    },
+    {
+      "img_filename": "screenshot_084.jpg",
+      "bbox": [563, 528, 588, 556],
+      "instruction": "Click the down temperature button",
+      "data_type": "icon",
+      "data_source": "wenkongqi"
+    }
+  ]

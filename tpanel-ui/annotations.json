@@ -1,0 +1,674 @@
+[
+  {
+    "id": 0,
+    "img_filename": "0000.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 1,
+    "img_filename": "0001.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 2,
+    "img_filename": "0002.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 3,
+    "img_filename": "0003.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 4,
+    "img_filename": "0004.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 5,
+    "img_filename": "0005.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 6,
+    "img_filename": "0006.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 7,
+    "img_filename": "0007.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 8,
+    "img_filename": "0008.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 9,
+    "img_filename": "0009.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 10,
+    "img_filename": "0010.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 11,
+    "img_filename": "0011.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 12,
+    "img_filename": "0012.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 13,
+    "img_filename": "0013.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 14,
+    "img_filename": "0014.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 15,
+    "img_filename": "0015.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 16,
+    "img_filename": "0016.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 17,
+    "img_filename": "0017.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 18,
+    "img_filename": "0018.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 19,
+    "img_filename": "0019.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 20,
+    "img_filename": "0020.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 21,
+    "img_filename": "0021.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 22,
+    "img_filename": "0022.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 23,
+    "img_filename": "0023.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 24,
+    "img_filename": "0024.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 25,
+    "img_filename": "0025.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 26,
+    "img_filename": "0026.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 27,
+    "img_filename": "0027.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 28,
+    "img_filename": "0028.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 29,
+    "img_filename": "0029.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 30,
+    "img_filename": "0030.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 31,
+    "img_filename": "0031.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 32,
+    "img_filename": "0032.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 33,
+    "img_filename": "0033.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 34,
+    "img_filename": "0034.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 35,
+    "img_filename": "0035.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 36,
+    "img_filename": "0036.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 37,
+    "img_filename": "0037.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 38,
+    "img_filename": "0038.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 39,
+    "img_filename": "0039.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 40,
+    "img_filename": "0040.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 41,
+    "img_filename": "0041.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 42,
+    "img_filename": "0042.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 43,
+    "img_filename": "0043.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 44,
+    "img_filename": "0044.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 45,
+    "img_filename": "0045.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 46,
+    "img_filename": "0046.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 47,
+    "img_filename": "0047.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 48,
+    "img_filename": "0048.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 49,
+    "img_filename": "0049.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 50,
+    "img_filename": "0050.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 51,
+    "img_filename": "0051.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 52,
+    "img_filename": "0052.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 53,
+    "img_filename": "0053.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 54,
+    "img_filename": "0054.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 55,
+    "img_filename": "0055.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 56,
+    "img_filename": "0056.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 57,
+    "img_filename": "0057.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 58,
+    "img_filename": "0058.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 59,
+    "img_filename": "0059.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 60,
+    "img_filename": "0060.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 61,
+    "img_filename": "0061.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 62,
+    "img_filename": "0062.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 63,
+    "img_filename": "0063.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 64,
+    "img_filename": "0064.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 65,
+    "img_filename": "0065.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 66,
+    "img_filename": "0066.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 67,
+    "img_filename": "0067.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 68,
+    "img_filename": "0068.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 69,
+    "img_filename": "0069.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 70,
+    "img_filename": "0070.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 71,
+    "img_filename": "0071.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 72,
+    "img_filename": "0072.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 73,
+    "img_filename": "0073.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 74,
+    "img_filename": "0074.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 75,
+    "img_filename": "0075.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 76,
+    "img_filename": "0076.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 77,
+    "img_filename": "0077.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 78,
+    "img_filename": "0078.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 79,
+    "img_filename": "0079.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 80,
+    "img_filename": "0080.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 81,
+    "img_filename": "0081.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 82,
+    "img_filename": "0082.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  },
+  {
+    "id": 83,
+    "img_filename": "0083.jpg",
+    "instruction": "",
+    "bbox": [],
+    "data_type": "touch",
+    "platform": ""
+  }
+]

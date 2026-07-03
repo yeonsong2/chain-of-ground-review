@@ -1,0 +1,24 @@
+.DS_Store
+*.zip
+__pycache__/
+*.pyc
+*.pyo
+*.orig
+*.swp
+
+# Model weights (too large for git)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Dataset images (downloadable via download_dataset.py)
+tpanel-ui/images/
+
+# Auto-generated visualizations
+visualizations_*/
+
+# Logs
+*.log
+*.output
